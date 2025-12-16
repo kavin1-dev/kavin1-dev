@@ -2,7 +2,7 @@
 
 Hi — I’m Kavin, a full‑stack engineer who builds delightful developer experiences, reliable web apps, and automation that saves time. I ship pragmatic solutions with clean code, an emphasis on DX, and production-ready practices.
 
-- 🔭 Currently building: a developer toolset to speed up onboarding & CI (replace with your project)
+- 🔭 Currently building: a developer toolset to speed up onboarding & CI 
 - 🌱 Learning: advanced TypeScript patterns, distributed systems, and scalable architectures
 - 💬 Ask me about: React, Next.js, TypeScript, Node.js, CI/CD, Docker, GitHub Actions
 - ⚡ Fun fact: I automate repetitive tasks and enjoy elegant CLI tools
@@ -44,7 +44,7 @@ Repo: [kavin1-dev/Weather Forecast App](https://github.com/kavin1-dev/TASK-2)
 - Mentoring, pair-programming, and technical talks
 
 ## Contact
-- Email: dravidkavin8@gmail.com-email.com (replace with real email)  
+- Email: dravidkavin8@gmail.com-email.com 
 - LinkedIn: [KAVIN V](www.linkedin.com/in/kavin-v-9b123530a)  
 
 Thanks for stopping by — feel free to say hi or open an issue on any repo if you want to collaborate 🚀
