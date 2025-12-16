@@ -1,8 +1,5 @@
 # Kavin (kavin1-dev) 👋
 
-[![Profile Views](https://komarev.com/ghpvc/?username=kavin1-dev&color=0e75b6)](https://github.com/kavin1-dev)  
-[![Follow](https://img.shields.io/github/followers/kavin1-dev?label=Follow&style=social)](https://github.com/kavin1-dev) [![Twitter](https://img.shields.io/twitter/follow/your_twitter?style=social)](https://twitter.com/your_twitter)
-
 Hi — I’m Kavin, a full‑stack engineer who builds delightful developer experiences, reliable web apps, and automation that saves time. I ship pragmatic solutions with clean code, an emphasis on DX, and production-ready practices.
 
 - 🔭 Currently building: a developer toolset to speed up onboarding & CI (replace with your project)
@@ -27,17 +24,17 @@ Hi — I’m Kavin, a full‑stack engineer who builds delightful developer expe
 ## Featured Projects
 > Replace placeholders with real project names & links.
 
-### AwesomeProject
-A lightning-fast CLI that automates developer workflows and scaffolding.  
-Repo: [kavin1-dev/awesome-project](https://github.com/kavin1-dev/awesome-project)
+### Driver Drowsiness System
+A real-time driver drowsiness detection system that monitors eye closure and alerts drivers to prevent accidents.
+Repo: [kavin1-dev/Driver Drowsiness System-project](https://github.com/kavin1-dev/driver-drowsiness-detection)
 
-### DevUX-Toolkit
-Shared components & utilities focused on developer experience and consistency.  
-Repo: [kavin1-dev/devux-toolkit](https://github.com/kavin1-dev/devux-toolkit)
+### To Do List
+A simple and efficient to-do list application for managing daily tasks and improving productivity.  
+Repo: [kavin1-dev/To-Do List](https://github.com/kavin1-dev/TASK-1)
 
-### Infrastructure Templates
-Opinionated Terraform + CI templates for production-ready services.  
-Repo: [kavin1-dev/infrastructure-templates](https://github.com/kavin1-dev/infrastructure-templates)
+### Weather Forecast App
+A fast and responsive weather forecast application that provides real-time weather updates and accurate forecasts.
+Repo: [kavin1-dev/Weather Forecast App](https://github.com/kavin1-dev/TASK-2)
 
 ---
 
@@ -47,18 +44,7 @@ Repo: [kavin1-dev/infrastructure-templates](https://github.com/kavin1-dev/infras
 - Mentoring, pair-programming, and technical talks
 
 ## Contact
-- Email: hello@your-email.com (replace with real email)  
-- LinkedIn: [Your Name](https://linkedin.com/in/yourprofile)  
-- Twitter: [@your_twitter](https://twitter.com/your_twitter)
-
----
-
-## GitHub Stats
-![Kavin's GitHub stats](https://github-readme-stats.vercel.app/api?username=kavin1-dev&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kavin1-dev&layout=compact&theme=radical)
-
-![Activity Graph](https://activity-graph.herokuapp.com/graph?username=kavin1-dev&theme=dracula)
-
----
+- Email: dravidkavin8@gmail.com-email.com (replace with real email)  
+- LinkedIn: [KAVIN V](www.linkedin.com/in/kavin-v-9b123530a)  
 
 Thanks for stopping by — feel free to say hi or open an issue on any repo if you want to collaborate 🚀
